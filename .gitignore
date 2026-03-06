@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs (αν θέλεις να μην ανέβουν τα πραγματικά)
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# HTML report (μπορείς να το ανεβάσεις αν θέλεις)
+log_report.html

@@ -1,0 +1,8 @@
+INFO Server started
+WARNING Disk usage high
+ERROR Connection failed
+INFO User login
+ERROR Database timeout
+WARNING Memory usage high
+ERROR Connection failed
+INFO Backup complete
