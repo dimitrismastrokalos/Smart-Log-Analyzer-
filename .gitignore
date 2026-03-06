@@ -1,7 +1,5 @@
-__pycache__/
+pycache/
 *.pyc
 *.log
 .env
 .vscode/
-.DS_Store
-log_report.html

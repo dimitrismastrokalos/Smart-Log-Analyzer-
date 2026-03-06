@@ -1,30 +1,34 @@
 # Smart Log Analyzer
 
-Smart Log Analyzer is a Python tool that analyzes log files and detects errors, warnings, and info messages.
+A Python tool that analyzes system logs and detects potential errors, warnings and suspicious patterns automatically.
 
 ## Features
 
-- Multi-file log analysis
-- Color-coded terminal output
-- Error pattern detection
-- Suggested fixes for common errors
-- Priority levels for issues
-- HTML report generation
+- Detects ERROR / WARNING patterns in logs
+- Counts occurrences of each event
+- Shows most frequent issues
+- Simple CLI interface
+- Easy to integrate into monitoring scripts
 
-## Usage
+## Technologies
 
-Run the program:
+- Python 3
+- Regular Expressions
+- File Parsing
+- Data Analysis
 
-python analyzer.py
+## Example log
 
-Then follow the menu instructions.
+INFO Server started
+WARNING High memory usage
+ERROR Database connection failed
 
-## Example
+## How to run
 
-The program analyzes logs and generates:
+```bash
+python analyzer.py logs.txt
 
-- Terminal report
-- HTML report (log_report.html)
 
-## Author
-DIMITRIS PANAGIOTIS MASTROKALOS 
+Author
+Dimitris-Panagiotis Mastrokalos
+Computer Science Student
